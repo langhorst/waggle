@@ -21,7 +21,7 @@ jobs:
       - name: go mod tidy -diff
         run: go mod tidy -diff
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
       - name: make check
